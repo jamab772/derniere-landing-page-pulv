@@ -1,0 +1,28 @@
+{
+  "name": "Total Painter - Pistola de Pintura Profesional 900W",
+  "description": "Landing page professional e de alta conversão para a pistola de pintura Total Painter 900W com envio grátis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation",
+    "accelerometer",
+    "autoplay",
+    "encrypted-media",
+    "fullscreen",
+    "gyroscope",
+    "midi",
+    "clipboard-read",
+    "clipboard-write",
+    "usb",
+    "xr-spatial-tracking",
+    "screen-wake-lock",
+    "magnetometer",
+    "ambient-light-sensor",
+    "battery",
+    "gamepad",
+    "picture-in-picture",
+    "display-capture",
+    "bluetooth"
+  ],
+  "majorCapabilities": []
+}
